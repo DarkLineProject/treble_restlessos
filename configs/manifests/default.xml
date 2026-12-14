@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote name="cawilliamson" fetch="https://github.com/cawilliamson/" />
+  <remote name="galios_priv" fetch="ssh://git@github.com/DarkLineProject/" />
   <remote name="cawilliamson_priv" fetch="ssh://git@github.com/cawilliamson/" />
   <remote name="lineage" fetch="https://github.com/LineageOS/" />
   <remote name="pixelos" fetch="https://gitlab.com/PixelOS-AOSP/" />
@@ -48,8 +49,8 @@
   <!-- cawilliamson: vendor_vndk-tests -->
   <project path="vendor/vndk-tests" name="android_vendor_vndk-tests" remote="cawilliamson" revision="main" clone-depth="1" />
 
-  <!-- cawilliamson-priv: vendor_cawilliamson_keys -->
-  <project path="vendor/cawilliamson_keys" name="android_vendor_cawilliamson_keys" remote="cawilliamson_priv" revision="main" clone-depth="1" />
+  <!-- GaliOS-priv: vendor_keys -->
+  <project path="vendor/galios_keys" name="galios_signing_keys" remote="galios_priv" revision="main" clone-depth="1" />
 
   <!-- pixel: google sans fonts -->
   <project path="vendor/pixel/gsans" name="proprietary_vendor_pixel_gsans" remote="pixelos" revision="seventeen" clone-depth="1" />
