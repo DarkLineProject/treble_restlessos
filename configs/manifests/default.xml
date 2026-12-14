@@ -2,7 +2,6 @@
 <manifest>
   <remote name="cawilliamson" fetch="https://github.com/cawilliamson/" />
   <remote name="galios_priv" fetch="ssh://git@github.com/DarkLineProject/" />
-  <remote name="cawilliamson_priv" fetch="ssh://git@github.com/cawilliamson/" />
   <remote name="lineage" fetch="https://github.com/LineageOS/" />
   <remote name="pixelos" fetch="https://gitlab.com/PixelOS-AOSP/" />
 
